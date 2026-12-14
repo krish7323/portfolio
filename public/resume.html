@@ -3,33 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Krishna Chandra Jha - Full Stack & Mobile App Developer Resume</title>
+    <title>Krishna Chandra Jha - Full Stack Software Developer Resume</title>
     <style>
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
+        @page {
+            size: A4;
+            margin: 12mm 14mm;
+        }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            line-height: 1.45;
+            font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.42;
             color: #1f2937;
             background-color: #f3f4f6;
             padding: 24px 16px;
         }
         .action-bar {
-            max-width: 840px;
+            max-width: 850px;
             margin: 0 auto 16px auto;
             display: flex;
             justify-content: space-between;
             align-items: center;
             gap: 12px;
+            flex-wrap: wrap;
+        }
+        .action-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
         }
         .action-btn {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            padding: 10px 18px;
+            padding: 9px 16px;
             border-radius: 8px;
             font-size: 13px;
             font-weight: 600;
@@ -42,7 +52,6 @@
             background-color: #059669;
             color: #ffffff;
             border-color: #047857;
-            box-shadow: 0 2px 4px rgba(5, 150, 105, 0.2);
         }
         .btn-primary:hover {
             background-color: #047857;
@@ -57,83 +66,87 @@
             color: #111827;
         }
         .resume-container {
-            max-width: 840px;
+            max-width: 850px;
             margin: 0 auto;
             background: #ffffff;
-            padding: 36px 44px;
+            padding: 32px 40px;
             border-radius: 8px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
         }
         header {
             text-align: center;
             border-bottom: 2px solid #111827;
-            padding-bottom: 12px;
-            margin-bottom: 14px;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
         }
         h1 {
-            font-size: 26px;
+            font-size: 24px;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.6px;
             color: #111827;
             font-weight: 800;
-            margin-bottom: 4px;
+            margin-bottom: 3px;
         }
         .subtitle {
-            font-size: 14px;
-            font-weight: 600;
-            color: #059669;
+            font-size: 13px;
+            font-weight: 700;
+            color: #047857;
             margin-bottom: 6px;
             letter-spacing: 0.2px;
         }
         .contact-info {
-            font-size: 12.5px;
-            color: #4b5563;
+            font-size: 11.5px;
+            color: #374151;
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 6px 14px;
+            gap: 4px 12px;
         }
         .contact-info a {
-            color: #0284c7;
+            color: #0369a1;
             text-decoration: none;
             font-weight: 500;
         }
         .contact-info a:hover {
             text-decoration: underline;
         }
+        section {
+            margin-bottom: 10px;
+        }
         h2 {
-            font-size: 13.5px;
+            font-size: 12.5px;
             text-transform: uppercase;
             letter-spacing: 0.8px;
             color: #111827;
             font-weight: 800;
             border-bottom: 1.5px solid #374151;
-            padding-bottom: 3px;
-            margin-top: 14px;
-            margin-bottom: 8px;
+            padding-bottom: 2px;
+            margin-top: 10px;
+            margin-bottom: 6px;
+            break-after: avoid;
         }
         p, li {
-            font-size: 12.5px;
+            font-size: 11.5px;
             color: #374151;
-            line-height: 1.45;
+            line-height: 1.4;
         }
         ul {
-            padding-left: 18px;
-            margin-top: 4px;
-            margin-bottom: 8px;
+            padding-left: 16px;
+            margin-top: 3px;
+            margin-bottom: 6px;
         }
         li {
-            margin-bottom: 3.5px;
+            margin-bottom: 2.5px;
         }
         .skills-grid {
             display: flex;
             flex-direction: column;
-            gap: 4px;
-            margin-bottom: 8px;
+            gap: 3px;
+            margin-bottom: 4px;
         }
         .skills-row {
-            font-size: 12.5px;
-            line-height: 1.4;
+            font-size: 11.5px;
+            line-height: 1.38;
         }
         .skills-row strong {
             color: #111827;
@@ -143,45 +156,47 @@
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            margin-top: 8px;
+            gap: 10px;
+            margin-top: 5px;
             margin-bottom: 2px;
+            break-after: avoid;
         }
         .item-title {
-            font-size: 13px;
+            font-size: 12px;
             font-weight: 700;
             color: #111827;
         }
         .item-role {
-            font-size: 12.5px;
+            font-size: 11.5px;
             font-weight: 600;
-            color: #059669;
+            color: #047857;
             font-style: italic;
         }
         .item-date {
-            font-size: 12px;
+            font-size: 11px;
             font-weight: 600;
             color: #4b5563;
             text-align: right;
             white-space: nowrap;
         }
         .project-item {
-            margin-bottom: 8px;
+            margin-bottom: 7px;
+            break-inside: avoid;
         }
         .project-title-line {
-            font-size: 13px;
+            font-size: 12px;
             font-weight: 700;
             color: #111827;
-            margin-top: 6px;
+            margin-top: 4px;
             margin-bottom: 2px;
         }
         .project-tech {
             font-weight: 500;
-            font-size: 12px;
+            font-size: 11px;
             color: #4b5563;
             font-style: italic;
         }
 
-        /* Print and PDF Optimization */
         @media print {
             body {
                 background: #ffffff;
@@ -192,151 +207,144 @@
             }
             .resume-container {
                 max-width: 100%;
-                padding: 12px 18px;
+                padding: 0;
                 box-shadow: none;
                 border-radius: 0;
             }
-            h1 { font-size: 22px; }
-            h2 { margin-top: 10px; margin-bottom: 6px; }
-            p, li, .skills-row { font-size: 11.5px; line-height: 1.35; }
+            h1 { font-size: 21px; }
+            .subtitle { font-size: 12px; }
+            h2 { font-size: 11.5px; margin-top: 8px; margin-bottom: 5px; }
+            p, li, .skills-row { font-size: 10.6px; line-height: 1.34; }
+            .item-title, .project-title-line { font-size: 11px; }
+            .item-role, .item-date, .project-tech { font-size: 10.2px; }
             a { text-decoration: none; color: #111827 !important; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Top Action Bar (Hidden when printing/saving to PDF) -->
     <div class="action-bar">
         <a href="/" class="action-btn btn-secondary">
             ← Back to Portfolio
         </a>
-        <button onclick="window.print()" class="action-btn btn-primary">
-            🖨️ Download / Print as PDF
-        </button>
+        <div class="action-group">
+            <a href="/resume.pdf" download="Krishna_Chandra_Jha_Resume.pdf" class="action-btn btn-secondary">
+                Download PDF
+            </a>
+            <button onclick="window.print()" class="action-btn btn-primary">
+                Print / Save PDF
+            </button>
+        </div>
     </div>
 
     <div class="resume-container">
-        
-        <!-- Header -->
         <header>
             <h1>Krishna Chandra Jha</h1>
-            <div class="subtitle">Full Stack Developer &amp; Mobile App Developer (React Native | MERN Stack)</div>
+            <div class="subtitle">Full Stack Software Developer | Mobile, Backend &amp; Cloud Engineering</div>
             <div class="contact-info">
-                <span>📍 Chandigarh / Zirakpur (Punjab), India</span>
-                <span>📞 <a href="tel:+917323000894">+91-7323000894</a></span>
-                <span>✉️ <a href="mailto:jhasatya7323@gmail.com">jhasatya7323@gmail.com</a></span>
-                <span>🌐 <a href="https://portfolio-ashen-alpha-dv0whhsamo.vercel.app/" target="_blank">Portfolio</a></span>
-                <span>💻 <a href="https://github.com/krish7323" target="_blank">GitHub</a></span>
-                <span>💼 <a href="https://linkedin.com/in/krishna-chandra-jha-423909321" target="_blank">LinkedIn</a></span>
+                <span>Chandigarh / Zirakpur (Punjab), India</span>
+                <span><a href="tel:+917323000894">+91-7323000894</a></span>
+                <span><a href="mailto:jhasatya7323@gmail.com">jhasatya7323@gmail.com</a></span>
+                <span><a href="https://portfolio-ashen-alpha-dv0whhsamo.vercel.app/" target="_blank" rel="noopener noreferrer">Portfolio</a></span>
+                <span><a href="https://github.com/krish7323" target="_blank" rel="noopener noreferrer">github.com/krish7323</a></span>
+                <span><a href="https://linkedin.com/in/krishna-chandra-jha-423909321" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
             </div>
         </header>
 
-        <!-- Professional Summary -->
         <section>
             <h2>Professional Summary</h2>
             <p>
-                Results-driven <strong>Full Stack &amp; Mobile App Developer</strong> with hands-on professional experience at Viz Digital building cross-platform mobile applications (React Native, Expo) and scalable web platforms (MERN Stack: MongoDB, Express.js, React.js, Node.js). Experienced in designing RESTful service-controller architectures, multi-tenant Admin/Vendor portals, real-time WebSocket communication, role-based access control (RBAC), and Android release pipelines (EAS &amp; Google Play Internal Beta tracks). Strong algorithmic background with <strong>500+ LeetCode problems solved</strong>. Holds a Master of Computer Applications (MCA) degree.
+                Full Stack Software Developer with hands-on experience building multi-role mobile applications, scalable web platforms, backend services, and cloud infrastructure. Experienced across <strong>React Native, Expo, React.js, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, Redis, Socket.IO, Docker, and AWS EC2</strong>. Skilled in designing RESTful architectures, multi-role authentication and RBAC, OTP security, transactional database workflows, automated testing, cloud staging deployments, and Android/iOS release engineering. Holds a Master of Computer Applications (MCA) degree with <strong>500+ LeetCode problems solved</strong>.
             </p>
         </section>
 
-        <!-- Technical Skills -->
         <section>
             <h2>Technical Skills</h2>
             <div class="skills-grid">
-                <div class="skills-row">
-                    <strong>Mobile App Development:</strong> React Native, Expo, EAS Build, Android Bundle Export, Map/GPS Pinning, Mobile State Management
-                </div>
-                <div class="skills-row">
-                    <strong>Frontend Engineering:</strong> React.js, Tailwind CSS, HTML5, CSS3, JavaScript (ES6+), Reusable Components, Responsive Design
-                </div>
-                <div class="skills-row">
-                    <strong>Backend &amp; APIs:</strong> Node.js, Express.js, RESTful API Architecture, Service-Controller Pattern, Middleware, Microservices
-                </div>
-                <div class="skills-row">
-                    <strong>Databases &amp; Storage:</strong> MongoDB Atlas (NoSQL), Mongoose ODM, MySQL, SQL, Database Indexing, Connection Pooling
-                </div>
-                <div class="skills-row">
-                    <strong>Real-Time &amp; Cloud:</strong> Socket.IO, Firebase Cloud Messaging (FCM), Google Maps API, Render Cloud Hosting
-                </div>
-                <div class="skills-row">
-                    <strong>Security &amp; Payments:</strong> Bcrypt Password Hashing, JWT Authentication, RBAC Permissions, Razorpay Payment Gateway
-                </div>
-                <div class="skills-row">
-                    <strong>Tools &amp; Practices:</strong> Git, GitHub, VS Code, Postman, Vite, C++, Python (Basic), Agile Workflows
-                </div>
+                <div class="skills-row"><strong>Programming Languages:</strong> JavaScript, TypeScript, SQL</div>
+                <div class="skills-row"><strong>Frontend Engineering:</strong> React.js, HTML, CSS, Tailwind CSS</div>
+                <div class="skills-row"><strong>Mobile Engineering:</strong> React Native, Expo, Android, iOS, EAS</div>
+                <div class="skills-row"><strong>Backend Engineering:</strong> Node.js, Express.js, REST APIs, Socket.IO</div>
+                <div class="skills-row"><strong>Database &amp; Infrastructure:</strong> MongoDB, MongoDB Atlas, PostgreSQL, Redis</div>
+                <div class="skills-row"><strong>Cloud &amp; DevOps:</strong> AWS EC2, Render, Docker, Docker Compose, Linux, Vercel</div>
+                <div class="skills-row"><strong>Security &amp; Architecture:</strong> JWT, RBAC, OTP Authentication, Rate Limiting, Concurrency Control, Database Transactions, Background Workers, Transactional Outbox</div>
+                <div class="skills-row"><strong>Development Tools:</strong> Git, GitHub, Antigravity, VS Code, Automated Testing, App Store Connect, Google Play Console</div>
             </div>
         </section>
 
-        <!-- Work Experience -->
         <section>
             <h2>Work Experience</h2>
             <div class="item-header">
                 <div>
-                    <span class="item-title">Viz Digital</span> &mdash; <span class="item-role">Web &amp; App Developer</span>
+                    <span class="item-title">VIZ Digital</span> &mdash; <span class="item-role">Web Developer</span>
                 </div>
                 <span class="item-date">March 2026 &ndash; Present | Zirakpur / Chandigarh, Punjab</span>
             </div>
             <ul>
-                <li>Engineer and deploy production-grade cross-platform mobile apps using <strong>React Native</strong> and <strong>Expo</strong> with EAS cloud build pipelines.</li>
-                <li>Develop responsive frontend web applications and reusable component libraries using <strong>React.js</strong> and <strong>Tailwind CSS</strong>.</li>
-                <li>Design, optimize, and maintain modular <strong>Node.js &amp; Express.js REST APIs</strong> supporting multi-tenant admin, vendor, and customer modules.</li>
-                <li>Implement security and performance safeguards including salted bcrypt password hashing, scoped token-based auth, RBAC permissions, and MongoDB query indexing.</li>
-                <li>Integrate <strong>Razorpay</strong> payment gateway with secure server-side order generation, signature verification, and webhook handling.</li>
-                <li>Collaborate in an Agile environment using Git/GitHub for feature branching, version control, and peer code reviews.</li>
+                <li>Engineered end-to-end web and cross-platform mobile applications using React Native, Expo, React.js, Node.js, Express.js, and MongoDB.</li>
+                <li>Designed and integrated modular REST APIs and real-time workflows powering multi-role Customer, Partner, Rider, and Administrative ecosystems.</li>
+                <li>Implemented business workflows across product catalogues, inventory management, order fulfilment, referral tracking, and Razorpay payment verification.</li>
+                <li>Built application security controls including salted bcrypt password hashing, JWT authentication, Role-Based Access Control (RBAC), OTP verification, and rate limiting.</li>
+                <li>Configured cloud staging infrastructure, database architecture, automated validation suites, and Android/iOS release pipelines (EAS, Google Play Console, App Store Connect).</li>
+                <li>Debugged cross-platform runtime, bundler, and backend concurrency issues using Git/GitHub and AI-assisted software engineering workflows.</li>
             </ul>
         </section>
 
-        <!-- Key Projects -->
         <section>
-            <h2>Key Projects</h2>
+            <h2>Flagship &amp; Key Projects</h2>
 
             <div class="project-item">
                 <div class="project-title-line">
-                    S-farmart Customer &amp; Partner Apps &ndash; Connected Commerce Ecosystem
-                    <span class="project-tech">| React Native, Expo, Node.js, Express, MongoDB Atlas, Socket.IO, Google Maps, EAS</span>
+                    S-Farmart &mdash; Multi-Vendor Quick Commerce &amp; Hyperlocal Delivery Ecosystem
+                    <span class="project-tech">| React Native, Expo, React.js, Node.js, Express.js, MongoDB, PostgreSQL, Redis, Socket.IO, AWS EC2, Docker</span>
                 </div>
                 <ul>
-                    <li>Engineered two interconnected React Native applications: <strong>Customer App</strong> (catalog browsing, GPS address pinning, cart checkout, live rider tracking) and <strong>Partner App</strong> (store controls, inventory management, live order alerts, fulfillment updates).</li>
-                    <li>Built layered security &amp; reliability safeguards: bcrypt hashing, scoped JWT auth, atomic inventory increments, checkout replay protection, sequential background-aware polling, and connection pooling.</li>
-                    <li>Verified builds via automated test suites, Expo Doctor dependency audits, and distributed Android release packages on Google Play internal testing tracks.</li>
+                    <li>Engineered a four-part connected quick-commerce ecosystem spanning Customer, Partner, and Rider mobile apps alongside an Admin and Sub-Admin web dashboard.</li>
+                    <li>Implemented MSG91 WhatsApp OTP authentication with distributed rate limiting, resend cooldowns, replay protection, verification attempt limits, JWT sessions, and granular RBAC.</li>
+                    <li>Built catalogue discovery, GPS location and Google Maps address workflows, cart and checkout, store-specific inventory separation, rider eligibility/routing, and Cash on Delivery (COD) workflows.</li>
+                    <li>Contributed to backend architecture combining MongoDB replica sets, Redis caching/locking, PostgreSQL-backed financial ledger workflows, transactional outbox processing, background workers, and Socket.IO updates.</li>
+                    <li>Deployed multi-instance API and dedicated background worker containers on AWS EC2 staging using Docker and Docker Compose with health checks, environment configs, and backup/migration workflows.</li>
+                    <li>Validated application and backend workflows through automated testing and isolated integration checks while progressing physical-device UAT and settlement reconciliation.</li>
+                    <li>Configured Android and iOS mobile signing and release workflows across Google Play internal testing tracks and App Store Connect upload preparation.</li>
                 </ul>
             </div>
 
             <div class="project-item">
                 <div class="project-title-line">
-                    Viz TV &ndash; OTT 4K Video Streaming Mobile Platform
-                    <span class="project-tech">| React Native, Node.js, Express, MongoDB, Google Play</span>
+                    ADPAYON &mdash; Digital Rewards, Advertising &amp; Multi-Level Referral Platform
+                    <span class="project-tech">| React Native, Expo, TypeScript, React.js, Node.js, Express.js, MongoDB Atlas, Render</span>
                 </div>
                 <ul>
-                    <li>Developed and published a high-throughput mobile video streaming app on Google Play (built at Viz Digital).</li>
-                    <li>Integrated custom media player controls with multi-bitrate streaming, video speed controls, offline downloads caching, and token-based media authorization.</li>
-                    <li>Designed low-latency indexed MongoDB schemas for high-concurrency movie recommendations, watchlist curation, and talent hunt video submissions.</li>
+                    <li>Developed a full-stack digital engagement platform unifying an Expo React Native mobile app, a web Admin dashboard, and Node.js/Express REST APIs in a monorepo with shared TypeScript packages.</li>
+                    <li>Implemented an eight-level referral engine supporting sponsor relationships, multi-level referral tracking, atomic sponsor assignment under concurrent registration, and administrative referral management.</li>
+                    <li>Built user authentication, offers and campaign modules, task-based engagement, wallet and reward workflows, redemption handling, news modules, and advertising placement placeholders prepared for future ad integration.</li>
+                    <li>Implemented JWT authentication, role-based authorization, fraud review workflows, audit logging, and media management backed by MongoDB Atlas.</li>
+                    <li>Deployed and verified API and Admin dashboard staging services on Render with MongoDB Atlas connectivity and API/database health checks.</li>
+                    <li>Resolved Android native SDK compatibility, Metro bundler, and Hermes issues, configured EAS cloud builds, and executed TypeScript and automated validation checks.</li>
                 </ul>
             </div>
 
             <div class="project-item">
                 <div class="project-title-line">
-                    Viz Travels (TourWebsite) &ndash; Travel Booking Platform
-                    <span class="project-tech">| React.js, Node.js, Express, MongoDB, Razorpay, RBAC</span>
+                    Viz TV &mdash; OTT Video Streaming Mobile Platform
+                    <span class="project-tech">| React Native, Node.js, Express.js, MongoDB, Google Play</span>
                 </div>
                 <ul>
-                    <li>Engineered a full-stack tour booking web platform featuring a multi-step booking flow, Admin Panel for tour lifecycle management, and Vendor Panel for listings.</li>
-                    <li>Integrated Razorpay payment gateway with server-side signature verification; built REST APIs with OTP authentication and optimized query indexing.</li>
+                    <li>Built and published a mobile video streaming application on Google Play Early Access (at VIZ Digital) featuring custom player controls, offline download caching, token-based authorization, and indexed MongoDB schemas.</li>
                 </ul>
             </div>
 
             <div class="project-item">
                 <div class="project-title-line">
-                    Fluencer App &ndash; Influencer &amp; Brand Collaboration Platform
-                    <span class="project-tech">| React Native, React.js, Node.js, Express, MongoDB, EAS Build</span>
+                    Viz Travels (TourWebsite) &amp; Fluencer App
+                    <span class="project-tech">| React.js, React Native, Node.js, Express.js, MongoDB, Razorpay</span>
                 </div>
                 <ul>
-                    <li>Built a full-stack mobile &amp; web application for influencer campaign management, deal escrow payouts, real-time messaging, and 10-digit mobile OTP authentication.</li>
+                    <li>Engineered multi-role Admin/Vendor panels with RBAC and Razorpay signature verification for Viz Travels, and creator campaign, escrow payout, and real-time chat workflows for Fluencer App.</li>
                 </ul>
             </div>
         </section>
 
-        <!-- Education -->
         <section>
             <h2>Education</h2>
             <div class="item-header">
@@ -353,16 +361,14 @@
             </div>
         </section>
 
-        <!-- Achievements -->
         <section>
             <h2>Achievements &amp; Activities</h2>
             <ul>
                 <li>Solved <strong>500+ Data Structures &amp; Algorithms problems</strong> across LeetCode and competitive coding platforms.</li>
-                <li>Production applications published and verified on <strong>Google Play Store</strong> and testing tracks.</li>
-                <li>Architected full-stack open-source platforms and active contributor on GitHub with 8+ deployed repositories.</li>
+                <li>Prepared and published mobile releases across <strong>Google Play Console</strong> testing tracks and <strong>App Store Connect</strong> pipelines.</li>
+                <li>Built and maintained full-stack web and mobile repositories on GitHub (<strong>github.com/krish7323</strong>).</li>
             </ul>
         </section>
-
     </div>
 
 </body>

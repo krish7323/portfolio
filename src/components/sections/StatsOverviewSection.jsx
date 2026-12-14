@@ -11,7 +11,7 @@ function Counter({ target, suffix = '' }) {
     if (!isInView) return;
     const num = parseInt(target, 10);
     let start = 0;
-    const duration = 1400; // ms
+    const duration = 1200;
     const stepTime = 25;
     const totalSteps = duration / stepTime;
     const increment = num / totalSteps;
@@ -38,10 +38,34 @@ function Counter({ target, suffix = '' }) {
 
 export default function StatsOverviewSection() {
   const stats = [
-    { value: 6, suffix: '+', label: 'Months Experience', desc: 'At Viz Digital building full-stack web and mobile apps', color: 'from-emerald-400 to-teal-500' },
-    { value: 20, suffix: '+', label: 'Modules & Features', desc: 'Production APIs, admin panels, and payment pipelines', color: 'from-cyan-400 to-blue-500' },
-    { value: 8, suffix: '+', label: 'Deployed Projects', desc: 'Connected mobile apps, MERN stack & commerce platforms', color: 'from-indigo-400 to-purple-500' },
-    { value: 10, suffix: '+', label: 'Core Technologies', desc: 'React.js, Node.js, Express, MongoDB, React Native & RBAC', color: 'from-amber-400 to-rose-500' }
+    {
+      value: 4,
+      suffix: '-App',
+      label: 'S-Farmart Ecosystem',
+      desc: 'Customer, Partner & Rider mobile apps with Admin & Sub-Admin web dashboard',
+      color: 'from-emerald-400 to-teal-500',
+    },
+    {
+      value: 8,
+      suffix: '-Level',
+      label: 'Referral Architecture',
+      desc: 'Sponsor hierarchy & atomic assignment in ADPAYON (documented contribution)',
+      color: 'from-cyan-400 to-blue-500',
+    },
+    {
+      value: 500,
+      suffix: '+',
+      label: 'DSA Problems Solved',
+      desc: 'Algorithmic problem solving across LeetCode and coding platforms',
+      color: 'from-indigo-400 to-purple-500',
+    },
+    {
+      value: 2,
+      suffix: ' Clouds',
+      label: 'Staging Deployments',
+      desc: 'Containerized AWS EC2 (Docker Compose) and Render + MongoDB Atlas staging',
+      color: 'from-amber-400 to-rose-500',
+    },
   ];
 
   return (
@@ -50,7 +74,7 @@ export default function StatsOverviewSection() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {stats.map((stat, index) => (
             <motion.div
-              key={index}
+              key={stat.label}
               initial={{ opacity: 0, y: 25 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -59,7 +83,7 @@ export default function StatsOverviewSection() {
               <TiltCard maxTilt={8} scale={1.03} className="h-full">
                 <div className="h-full bg-[#0C111E]/65 border border-white/[0.08] hover:border-emerald-500/40 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 shadow-xl group backdrop-blur-md">
                   <div>
-                    <div className="text-4xl sm:text-5xl tracking-tight text-white mb-2 font-black">
+                    <div className="text-3xl sm:text-4xl tracking-tight text-white mb-2 font-black">
                       <Counter target={stat.value} suffix={stat.suffix} />
                     </div>
                     <div className={`w-10 h-1 bg-gradient-to-r ${stat.color} rounded-full mb-3 group-hover:w-16 transition-all duration-300 shadow-[0_0_10px_rgba(16,185,129,0.3)]`} />

@@ -16,7 +16,7 @@ export default function Header() {
   }, []);
 
   const navItems = [
-    { label: 'About', href: '#home' },
+    { label: 'About', href: '#about' },
     { label: 'Experience', href: '#experience' },
     { label: 'Projects', href: '#projects' },
     { label: 'Skills', href: '#skills' },
@@ -24,15 +24,16 @@ export default function Header() {
   ];
 
   return (
-    <header className={`sticky top-0 z-50 w-full transition-all duration-300 ${
-      scrolled 
-        ? 'bg-[#06080F]/85 backdrop-blur-2xl border-b border-white/[0.08] shadow-2xl shadow-black/60 py-3.5' 
-        : 'bg-transparent border-b border-transparent py-5'
-    } px-6 sm:px-12 lg:px-20`}>
+    <header
+      className={`sticky top-0 z-50 w-full transition-all duration-300 ${
+        scrolled
+          ? 'bg-[#06080F]/85 backdrop-blur-2xl border-b border-white/[0.08] shadow-2xl shadow-black/60 py-3.5'
+          : 'bg-transparent border-b border-transparent py-5'
+      } px-6 sm:px-12 lg:px-20`}
+    >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        
         {/* Monogram Logo with Glowing Beacon */}
-        <a href="#home" data-cursor="KJ" className="flex items-center gap-3 group">
+        <a href="#home" data-cursor="KJ" aria-label="Krishna Chandra Jha Home" className="flex items-center gap-3 group">
           <div className="relative">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-400 via-teal-400 to-cyan-400 flex items-center justify-center text-black font-black text-sm shadow-lg shadow-emerald-500/25 group-hover:scale-105 group-hover:shadow-emerald-500/40 transition-all">
               KJ
@@ -45,13 +46,14 @@ export default function Header() {
             </span>
             <span className="text-[10px] font-mono text-zinc-400 tracking-wider mt-1 flex items-center gap-1">
               <Sparkles className="w-2.5 h-2.5 text-emerald-400" />
-              <span>Full Stack & Mobile Developer</span>
+              <span>Full Stack, Mobile &amp; Cloud Engineering</span>
             </span>
           </div>
         </a>
 
         {/* Desktop Links with Sliding Glow Pill */}
-        <nav 
+        <nav
+          aria-label="Primary navigation"
           onMouseLeave={() => setHoveredTab(null)}
           className="hidden md:flex items-center gap-1 bg-[#0D121F]/80 border border-white/[0.08] p-1.5 rounded-full backdrop-blur-xl shadow-lg"
         >
@@ -82,22 +84,21 @@ export default function Header() {
             data-cursor="Connect"
             className="hidden sm:inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 text-black text-xs font-extrabold tracking-tight shadow-lg shadow-emerald-500/25 hover:shadow-emerald-500/50 hover:scale-105 transition-all duration-300 relative overflow-hidden group"
           >
-            {/* Shimmer sweep */}
             <span className="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/40 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-out" />
-            <span className="relative z-10">Get In Touch</span>
+            <span className="relative z-10">Contact Me</span>
             <ArrowUpRight className="w-3.5 h-3.5 relative z-10 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </a>
 
-          {/* Mobile Menu Button */}
           <button
+            type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="md:hidden p-2.5 rounded-xl bg-zinc-900/80 border border-zinc-800 text-zinc-200 hover:text-white"
-            aria-label="Toggle Menu"
+            aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
           </button>
         </div>
-
       </div>
 
       {/* Mobile Drawer */}
@@ -125,7 +126,7 @@ export default function Header() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full flex items-center justify-center gap-2 py-3.5 rounded-full bg-gradient-to-r from-emerald-400 to-cyan-400 text-black text-xs font-extrabold shadow-lg shadow-emerald-500/20"
               >
-                <span>Get In Touch</span>
+                <span>Contact Me</span>
                 <ArrowUpRight className="w-4 h-4" />
               </a>
             </div>

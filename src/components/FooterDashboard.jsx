@@ -8,13 +8,14 @@ export default function FooterDashboard() {
             <span className="font-bold text-white">Krishna Chandra Jha</span>
           </div>
           <span className="hidden sm:inline text-zinc-600">•</span>
-          <span>Full Stack Web & Mobile Developer</span>
+          <span>Full Stack Software Developer | Mobile, Backend &amp; Cloud Engineering</span>
           <span className="hidden sm:inline text-zinc-600">•</span>
           <span>&copy; {new Date().getFullYear()} All Rights Reserved</span>
         </div>
-        
-        <nav className="flex items-center gap-6 text-xs font-semibold">
+
+        <nav aria-label="Footer navigation" className="flex flex-wrap items-center justify-center gap-6 text-xs font-semibold">
           <a href="#home" className="hover:text-emerald-400 transition-colors">Home</a>
+          <a href="#about" className="hover:text-emerald-400 transition-colors">About</a>
           <a href="#experience" className="hover:text-emerald-400 transition-colors">Experience</a>
           <a href="#projects" className="hover:text-emerald-400 transition-colors">Projects</a>
           <a href="#skills" className="hover:text-emerald-400 transition-colors">Skills</a>
